@@ -1,4 +1,4 @@
-package com.swiftdesk.agent.config;
+package com.swiftdesk.config;
 
 import com.swiftdesk.agent.entity.*;
 import com.swiftdesk.agent.repository.SupportAgentRepository;
